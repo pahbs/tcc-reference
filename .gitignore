@@ -1,0 +1,25 @@
+# Licensed commercial imagery (NextView) and its set files: never in this repo
+chips/*
+!chips/glight/
+!chips/glight-cook/
+!chips/fi-nls/
+data/vhr-*.json
+data/wv-*.json
+*.ntf
+*.NTF
+*.tif
+*.vrt
+# local sites, work folders, reviews and credentials
+historical/data/thumbs/
+site_local/
+tcc_work/
+*reviews*.geojson
+!docs/sample_reviews.geojson
+credentials*
+*.ini
+.env
+# tooling
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+node_modules/
